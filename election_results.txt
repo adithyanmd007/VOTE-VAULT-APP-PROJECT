@@ -1,0 +1,8 @@
+
+--- VOTEVAULT ELECTION RESULTS ---
+Total Votes Cast: 4
+----------------------------------
+Adi : 1 vote(s) (25.0%)
+Arpi : 3 vote(s) (75.0%)
+----------------------------------
+Winner: Arpi
