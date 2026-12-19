@@ -73,4 +73,4 @@ pylint main.py election_core.py
 ---
 
 ## GitHub Repository
-- **Repository Link:** [[https://github.com/adithyanmd](https://github.com/adithyanmd)
+- **Repository Link:** https://github.com/adithyanmd/VOTE-VAULT-APP-PROJECT
